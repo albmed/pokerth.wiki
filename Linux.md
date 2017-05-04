@@ -58,7 +58,7 @@ Binary is left in (./pokerth)
 * if an specific mode has to be set: `CONFIG+="mode" (ie: CONFIG+="client c++11")`
   
 ## KNOWN BUGS 
-* if compiled with GCC 6.x and QT 5, need to add `QMAKE_CFLAGS_ISYSTEM=""` to qmake command (It seems it's a QT bug: https://bugreports.qt.io/browse/QTBUG-53375)
-* if Makefile is generated with Qt 4.x and compiler uses c++98 mode (default for GCC 4.8+ and 5.X), lboost_chrono is needed in pokerth_server.pro (server version) and pokerth_game.pro (client version). 
+* (*)if compiled with GCC 6.x and QT 5, need to add `QMAKE_CFLAGS_ISYSTEM=""` to qmake command (It seems it's a QT bug: https://bugreports.qt.io/browse/QTBUG-53375)
+* (**)if Makefile is generated with Qt 4.x and compiler uses c++98 mode (default for GCC 4.8+ and 5.X), lboost_chrono is needed in pokerth_server.pro (server version) and pokerth_game.pro (client version). 
 This is because websockets >= 0.5 needs a chrono library. Since c++98 does not have std::chrono, it uses boost::chono     
 This shouldn't be an issue anymore. Please, report if it fails. 
