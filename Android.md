@@ -33,7 +33,7 @@ Remarks:
         * [export ANDROID_API_LEVEL="9"] for [export ANDROID_API_LEVEL="<NDK_VERSION>"], where <NDK_VERSION> is your ANDROID NDK version. 
 
 ## Get code
-Same as version for [Linux](https://github.com/albmed/pokerth/wiki/Linux)
+Same as version for [Linux](https://github.com/albmed/pokerth/wiki/Linux#get-code)
 
 ## Compilation
 set ANDROID_NDK_ROOT variable to its directory. E.g.: 
