@@ -21,7 +21,7 @@ $ ./build-all.sh [NDK_DIRECTORY] ## (eg: ./build-all.sh ~/android/android-ndk-r1
 
 Remarks:  
 * This process could lauch some errors. It's possible one has to manually modify some variables in build-all.sh. Good luck ;) 
-* If don't have wine installed (https://www.winehq.org/) there is two options:
+* If don't have wine installed (https://www.winehq.org/) there are two options:
     * Install it ;) 
     * Some steps... 
         * Check your protoc version ($ protoc --version) 
