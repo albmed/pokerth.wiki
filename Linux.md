@@ -1,20 +1,10 @@
-# PokerTH building HOWTO 
-## 0. Introduction
-This little guide describes how to compile and build PokerTH 1.1.X across different platforms and targets (server & client) 
-### Conventions:
-* Commands are marked with "$" at the beginning of the line, which only means terminal prompt. Don't type "$" key! ;) 
-
-### Compilation:
-* Currently, PokerTH admits c++11 compilation mode, which IMHO I'd would always use it. However, this guide does not use it, by default. To make it compile using c++11 mode, just add to CONFIG variable while running qmake (ie: qmake <OPTIONS> CONFIG+="c++11 [OPTIONS]" [...])
-(GCC 6.X uses c++14 mode, by default, so it's not necessary to alter CONFIG variable)
-
-## 1. Linux
+# Build PokerTH for Linux 
 It should compile with: 
 * Compiler: CGG 4.8+, 5.x, 6.x (* KNOWN BUGS) 
 * Mode: c++98 (** KNOWS BUGS), c++11 
 * QT: 4.x (>= 4.8), 5.x 
 
-### Requirements
+## Requirements
 The following DEVELOPMENT packages are required to compile the server. 
 Runtime libraries are not enough to compile. Development packages are mandatory (ie: libXXXX_dev)
 
@@ -40,7 +30,7 @@ Runtime libraries are not enough to compile. Development packages are mandatory 
 * libSQLite3 --> http://sqlite.org/
 * protoc >= 2.3.0 (during build), libprotobuf >= 2.3.0 -> https://github.com/google/protobuf
 
-### Get code 
+## Get code 
 For now, it's in my repo: https://github.com/albmed/pokerth/tree/stable
 Two ways to get code: 
 1. Clone repo from git and switch to stable branch:     
@@ -49,25 +39,25 @@ Two ways to get code:
     `$ git checkout stable`    
 2. Get version source code: https://github.com/albmed/pokerth/archive/v1.1.2-alpha-rc1.tar.gz
 
-### Compilation 
-Server (official):    
+## Compilation 
+### Server (official):    
 * `$ qmake CONFIG+="official_server" -spec linux-g++ pokerth.pro`     
 * `$ make`     
 
 Binaries are left in (./bin/pokerth_server and ./chatcleaner)
 
-Client:     
+### Client:     
 * `$ qmake CONFIG+="client" -spec linux-g++ pokerth.pro`      
 * `$ make`     
 
 Binary is left in (./pokerth) 
 
-### Options (for qmake)
+## Options (for qmake)
 * if development libraries are not in /usr (default) add: `PREFIX="/path_to_libraries" (ie: PREFIX="/usr/local")`
 * if an specific compiler has to be set: `QMAKE_CC="C compiler" QMAKE_CXX="C++ compiler" (ie: QMAKE_CC="/usr/bin/gcc-5" QMAKE_CXX="/usr/bin/g++-5")`
 * if an specific mode has to be set: `CONFIG+="mode" (ie: CONFIG+="client c++11")`
   
-### KNOWN BUGS 
+## KNOWN BUGS 
 * if compiled with GCC 6.x and QT 5, need to add `QMAKE_CFLAGS_ISYSTEM=""` to qmake command (It seems it's a QT bug: https://bugreports.qt.io/browse/QTBUG-53375)
 * if Makefile is generated with Qt 4.x and compiler uses c++98 mode (default for GCC 4.8+ and 5.X), lboost_chrono is needed in pokerth_server.pro (server version) and pokerth_game.pro (client version). 
 This is because websockets >= 0.5 needs a chrono library. Since c++98 does not have std::chrono, it uses boost::chono 
