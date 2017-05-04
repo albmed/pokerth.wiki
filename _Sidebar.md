@@ -1,1 +1,6 @@
-This is a side bar... 
+* [Home]
+* [Building PokerTH]
+* * [Linux]
+* * [Windows]
+* * [Android]
+* * [MacOS]
