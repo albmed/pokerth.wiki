@@ -72,9 +72,3 @@ Binary is left in (./pokerth)
 * if Makefile is generated with Qt 4.x and compiler uses c++98 mode (default for GCC 4.8+ and 5.X), lboost_chrono is needed in pokerth_server.pro (server version) and pokerth_game.pro (client version). 
 This is because websockets >= 0.5 needs a chrono library. Since c++98 does not have std::chrono, it uses boost::chono 
 This shouldn't be an issue anymore. Please, report if it fails. 
-
-
-
-
-
-(Updated: 03/05/2017)
