@@ -44,17 +44,17 @@ Two ways to get code:
 
 ## Compilation 
 ### Server (official): 
-    ```
-    $ qmake CONFIG+="official_server" -spec linux-g++ pokerth.pro
-    $ make
-    ```
+```
+$ qmake CONFIG+="official_server" -spec linux-g++ pokerth.pro
+$ make
+```
 Binaries are left in (./bin/pokerth_server and ./chatcleaner)
 
 ### Client: 
-    ```
-    $ qmake CONFIG+="client" -spec linux-g++ pokerth.pro
-    $ make
-    ```
+```
+$ qmake CONFIG+="client" -spec linux-g++ pokerth.pro
+$ make
+```
 Binary is left in (./pokerth) 
 
 ## Options (for qmake)
