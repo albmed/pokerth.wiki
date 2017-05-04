@@ -50,7 +50,7 @@ $ sudo make protobuf
 ```
 
 ## Get code
-Same as version for [Linux](https://github.com/albmed/pokerth/wiki/Linux)
+Same as version for [Linux](https://github.com/albmed/pokerth/wiki/Linux#get-code)
 
 ## Compilation 
 First add compiler into PATH variable. Paths might be different depending on your local system. Make sure that both protoc and qmake commands (from MXE) are within path. 
