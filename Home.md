@@ -1,3 +1,3 @@
-![PokerTH](https://www.pokerth.net/images/pokerth-template-logo_light.png) 
+## PokerTH WIKI
 
 Table of contents: 
