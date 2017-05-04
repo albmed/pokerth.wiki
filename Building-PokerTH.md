@@ -8,7 +8,7 @@ This little guide describes how to compile and build PokerTH 1.1.X across differ
 * Currently, PokerTH admits c++11 compilation mode, which IMHO I'd would always use it. However, this guide does not use it, by default. To make it compile using c++11 mode, just add to CONFIG variable while running qmake (ie: qmake <OPTIONS> CONFIG+="c++11 [OPTIONS]" [...])
 (GCC 6.X uses c++14 mode, by default, so it's not necessary to alter CONFIG variable)
 
-[Linux](https://github.com/albmed/pokerth/wiki/Linux)
-[Windows]
-[Android]
-[MacOS] 
+[Linux](https://github.com/albmed/pokerth/wiki/Linux)    
+[Windows]     
+[Android]     
+[MacOS]      
