@@ -21,11 +21,12 @@ $ ./build-all.sh [NDK_DIRECTORY] ## (eg: ./build-all.sh ~/android/android-ndk-r1
 
 Remarks:  
 * This process could lauch some errors. It's possible one has to manually modify some variables in build-all.sh. Good luck ;) 
+* Important note: ndk versions > r13b do not create a complete toolchain - better use max r13b then
 * If don't have wine installed (https://www.winehq.org/) there are two options:
     * Install it ;) 
     * Some steps... 
         * Check your protoc version ($ protoc --version) 
-        * Edit build-all.sh and replace [export PROTOBUF_VERSION="2.4.1"] for [export PROTOBUF_VERSION="<protoc version>"] 
+        * Edit build-all.sh and replace [export PROTOBUF_VERSION="2.4.1"] for [export PROTOBUF_VERSION="<your protoc version>"] 
         * Edit build-protobuf.sh and replace [--with-protoc=\`wine ${TOPDIR}/protoc-2.4.1.exe\`] for [--with-protoc=/usr/bin/protoc] in ./configure command 
         * Edit pokerth-protocol.pro and remove "wine" from android entry 
     * Depending on your device, might be usefull to edit build-all.sh and replace: 
