@@ -26,7 +26,7 @@ Remarks:
     * Install it ;) 
     * Some steps... 
         * Check your protoc version ($ protoc --version) 
-        * Edit build-all.sh and replace [export PROTOBUF_VERSION="2.4.1"] for [export PROTOBUF_VERSION=" <your protoc version> "] 
+        * Edit build-all.sh and replace [export PROTOBUF_VERSION="2.4.1"] for [export PROTOBUF_VERSION="your protoc version"] 
         * Edit build-protobuf.sh and replace [--with-protoc=\`wine ${TOPDIR}/protoc-2.4.1.exe\`] for [--with-protoc=/usr/bin/protoc] in ./configure command 
         * Edit pokerth-protocol.pro and remove "wine" from android entry 
     * Depending on your device, might be usefull to edit build-all.sh and replace: 
