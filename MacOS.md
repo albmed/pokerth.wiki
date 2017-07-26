@@ -5,7 +5,6 @@ This howto refers to a pokerth client build on a fresh installed OSX 10.12 Sierr
 ## Requirements 
 
 * Install Xcode from AppStore and start it (SDL’s needed to be installed for qmake)
-
 Xcode command line tools have to be installed too - but you will be asked 1st time you try to use git command on command line/terminal in order to clone pokerth git-repository
 
 * Download and Install qt5.9 from qt.io (you will need an account)
