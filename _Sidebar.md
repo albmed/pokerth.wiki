@@ -4,5 +4,4 @@
     * [Windows](https://github.com/albmed/pokerth/wiki/Windows)
     * [Android](https://github.com/albmed/pokerth/wiki/Android)
     * [MacOS](https://github.com/albmed/pokerth/wiki/MacOS)
-* [Running an official server](https://github.com/albmed/pokerth/wiki/OfficialServer)
-* [Running a dedicated server](https://github.com/albmed/pokerth/wiki/DedicatedServer)
+* [Running server](https://github.com/albmed/pokerth/wiki/Running-Server)
