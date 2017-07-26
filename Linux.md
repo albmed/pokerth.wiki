@@ -29,6 +29,7 @@ Runtime libraries are not enough to compile. Development packages are mandatory 
 * libSDL_mixer, libSDL  --> http://www.libsdl.org/
 * libSQLite3 --> http://sqlite.org/
 * protoc >= 2.3.0 (during build), libprotobuf >= 2.3.0 -> https://github.com/google/protobuf
+* libmysql++, for official server
 
 ## Get code 
 For now, it's in my repo: https://github.com/albmed/pokerth/tree/stable
