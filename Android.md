@@ -23,14 +23,16 @@ Remarks:
 * This process could lauch some errors. It's possible one has to manually modify some variables in build-all.sh. Good luck ;) 
 * Important note: ndk versions > r13b do not create a complete toolchain - better use max r13b then
 * If don't have wine installed (https://www.winehq.org/) there are two options:
-    * Install it ;) 
+    * Steps: 
+        * Install it ;) 
+        * Get protoc for windows: https://github.com/google/protobuf/releases/download/v2.4.1/protoc-2.4.1-win32.zip, and extract it in PokerTH source directory. Then, rename `protoc-2.4.1.exe` to `protoc.exe`. Note that build for protobuf shall fail, but it's not a big deal. Just ignore it. 
     * Some steps... 
         * Check your protoc version ($ protoc --version) 
         * Edit build-all.sh and replace [export PROTOBUF_VERSION="2.4.1"] for [export PROTOBUF_VERSION="your protoc version"] 
         * Edit build-protobuf.sh and replace [--with-protoc=\`wine ${TOPDIR}/protoc-2.4.1.exe\`] for [--with-protoc=/usr/bin/protoc] in ./configure command 
         * Edit pokerth-protocol.pro and remove "wine" from android entry 
     * Depending on your device, might be usefull to edit build-all.sh and replace: 
-        * [export ARM_TARGET="armv5"] for [export ARM_TARGET="armv7"]
+        * [export ARM_TARGET="armv5"] for [export ARM_TARGET="armv7"]. Make sure your android device is able to run with armv-7 architecture before switch. If you are not sure, just leave "armv5". See later note in compilation process (*) 
         * [export ANDROID_API_LEVEL="9"] for [export ANDROID_API_LEVEL="<NDK_VERSION>"], where <NDK_VERSION> is your ANDROID NDK version. 
 
 ## Get code
@@ -49,6 +51,25 @@ Run qmake for Android and make. E.g:
 $ ~/Qt/Qt5.7.1/5.7/android_armv7/bin/qmake CONFIG+="client gui_800x480" PREFIX+="[CMOSS_DIRECTORY]/bin/droid" -spec android-g++ pokerth.pro
 $ make 
 ```
+
+Remark: 
+* (*) If you modified ARM architecture when compiling CMOSS (from armv5 to armv7), before running `qmake` and `make` you have to replace in `pokerth_game.pro`: 
+
+    ```
+    android{
+	LIBPATH += $${PREFIX}/lib/armv5
+	LIB_DIRS = $${PREFIX}/lib/armv5
+    }
+    ```
+
+    for 
+
+    ```
+    android{
+	LIBPATH += $${PREFIX}/lib/armv7
+	LIB_DIRS = $${PREFIX}/lib/armv7
+    }
+    ```
 
 Once finished, ./libpokerth.so must be created 
 
