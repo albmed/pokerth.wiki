@@ -31,9 +31,9 @@ Remarks:
         * Edit build-all.sh and replace [export PROTOBUF_VERSION="2.4.1"] for [export PROTOBUF_VERSION="your protoc version"] 
         * Edit build-protobuf.sh and replace [--with-protoc=\`wine ${TOPDIR}/protoc-2.4.1.exe\`] for [--with-protoc=/usr/bin/protoc] in ./configure command 
         * Edit pokerth-protocol.pro and remove "wine" from android entry 
-    * Depending on your device, might be usefull to edit build-all.sh and replace: 
-        * [export ARM_TARGET="armv5"] for [export ARM_TARGET="armv7"]. Make sure your android device is able to run with armv-7 architecture before switch. If you are not sure, just leave "armv5". See later note in compilation process (*) 
-        * [export ANDROID_API_LEVEL="9"] for [export ANDROID_API_LEVEL="<NDK_VERSION>"], where <NDK_VERSION> is your ANDROID NDK version. 
+* Depending on your device, might be usefull to edit build-all.sh and replace: 
+    * [export ARM_TARGET="armv5"] for [export ARM_TARGET="armv7"]. Make sure your android device is able to run with armv-7 architecture before switch. If you are not sure, just leave "armv5". See later note in compilation process (*) 
+    * [export ANDROID_API_LEVEL="9"] for [export ANDROID_API_LEVEL="<NDK_VERSION>"], where <NDK_VERSION> is your ANDROID NDK version. 
 
 ## Get code
 Same as version for [Linux](https://github.com/albmed/pokerth/wiki/Linux#get-code)
@@ -53,7 +53,7 @@ $ make
 ```
 
 Remark: 
-* (*) If you modified ARM architecture when compiling CMOSS (from armv5 to armv7), before running `qmake` and `make` you have to replace in `pokerth_game.pro`: 
+* (*) If you modified ARM architecture when compiling CMOSS (from armv5 to armv7), before running `qmake` and `make` you have to replace in `pokerth_game.pro` from: 
 
     ```
     android{
@@ -62,7 +62,7 @@ Remark:
     }
     ```
 
-    for 
+    to
 
     ```
     android{
