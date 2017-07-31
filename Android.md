@@ -52,7 +52,13 @@ $ ~/Qt/Qt5.7.1/5.7/android_armv7/bin/qmake CONFIG+="client gui_800x480" PREFIX+=
 $ make 
 ```
 
-Remark: 
+Once finished, ./libpokerth.so must be created 
+
+Remarks: 
+* If Qt for Android is different than 5.7.1, you have to correct some files, replacing [#include "QtGui/5.7.1/..."] for the aproppiate version you donwloaded, in following files: 
+    * ./src/gui/qt/aboutpokerth/aboutpokerthimpl.cpp 
+    * ./src/gui/qt/gametable/gametableimpl.cpp
+    * ./src/gui/qt/startwindow/startwindowimpl.cpp
 * (*) If you modified ARM architecture when compiling CMOSS (from armv5 to armv7), before running `qmake` and `make` you have to replace in `pokerth_game.pro` from: 
 
     ```
@@ -70,14 +76,6 @@ Remark:
 	LIB_DIRS = $${PREFIX}/lib/armv7
     }
     ```
-
-Once finished, ./libpokerth.so must be created 
-
-Remarks: 
-* If Qt for Android is different than 5.7.1, you have to correct some files, replacing [#include "QtGui/5.7.1/..."] for the aproppiate version you donwloaded, in following files: 
-    * ./src/gui/qt/aboutpokerth/aboutpokerthimpl.cpp 
-    * ./src/gui/qt/gametable/gametableimpl.cpp
-    * ./src/gui/qt/startwindow/startwindowimpl.cpp
 
 ## Get Android SDK 
 Download "https://dl.google.com/android/repository/tools_r25.2.3-linux.zip" (or newer) and uncompress in any folder  
