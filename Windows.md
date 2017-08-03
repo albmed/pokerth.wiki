@@ -52,6 +52,11 @@ $ sudo make protobuf
 ## Get code
 Same as version for [Linux](https://github.com/albmed/pokerth/wiki/Linux#get-code)
 
+## (optional) re-compile .proto files - you will need to have wine installed
+```
+wine /opt/mingw/usr/i686-w64-mingw32.static/bin/protoc.exe -I=/path/to/pokerth/ --cpp_out=/path/to/pokerth/src/third_party/protobuf/ /path/to/pokerth/pokerth.proto /path/to/pokerth/chatcleaner.proto
+```
+
 ## Compilation 
 First add compiler into PATH variable. Paths might be different depending on your local system. Make sure that both protoc and qmake commands (from MXE) are within path. 
 
