@@ -55,7 +55,7 @@ Same as version for [Linux](https://github.com/albmed/pokerth/wiki/Linux#get-cod
 ## (optional) re-compile .proto files
 if you get compiler errors concerning protobuf you will have to re-compile the .proto files
 ```
-/opt/mingw/usr/i686-w64-mingw32.static/bin/protoc.exe -I=/path/to/pokerth/ --cpp_out=/path/to/pokerth/src/third_party/protobuf/ /path/to/pokerth/pokerth.proto /path/to/pokerth/chatcleaner.proto
+/opt/mingw/usr/x86_64-pc-linux-gnu/bin/protoc -I=/path/to/pokerth/ --cpp_out=/path/to/pokerth/src/third_party/protobuf/ /path/to/pokerth/pokerth.proto /path/to/pokerth/chatcleaner.proto
 ```
 
 ## Compilation 
