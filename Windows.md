@@ -53,9 +53,9 @@ $ sudo make protobuf
 Same as version for [Linux](https://github.com/albmed/pokerth/wiki/Linux#get-code)
 
 ## (optional) re-compile .proto files
-if you get compiler errors concerning protobuf you will have to re-compile the .proto files - wine (https://www.winehq.org/) has to be installed
+if you get compiler errors concerning protobuf you will have to re-compile the .proto files
 ```
-wine /opt/mingw/usr/i686-w64-mingw32.static/bin/protoc.exe -I=/path/to/pokerth/ --cpp_out=/path/to/pokerth/src/third_party/protobuf/ /path/to/pokerth/pokerth.proto /path/to/pokerth/chatcleaner.proto
+/opt/mingw/usr/i686-w64-mingw32.static/bin/protoc.exe -I=/path/to/pokerth/ --cpp_out=/path/to/pokerth/src/third_party/protobuf/ /path/to/pokerth/pokerth.proto /path/to/pokerth/chatcleaner.proto
 ```
 
 ## Compilation 
