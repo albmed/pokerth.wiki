@@ -26,7 +26,7 @@ Remarks:
     * Steps: 
         * Install it ;) 
         * Get protoc for windows: https://github.com/google/protobuf/releases/download/v2.4.1/protoc-2.4.1-win32.zip, and extract it in PokerTH source directory. Then, rename `protoc-2.4.1.exe` to `protoc.exe`. Note that build for protobuf shall fail, but it's not a big deal. Just ignore it. 
-    * Some steps... 
+    * Some steps... NOTE: **This process will fail if protoc >= 2.6.0** (needs an update... it's coming when time xD) 
         * Check your protoc version ($ protoc --version) 
         * Edit build-all.sh and replace [export PROTOBUF_VERSION="2.4.1"] for [export PROTOBUF_VERSION="your protoc version"] 
         * Edit build-protobuf.sh and replace [--with-protoc=\`wine ${TOPDIR}/protoc-2.4.1.exe\`] for [--with-protoc=/usr/bin/protoc] in ./configure command 
